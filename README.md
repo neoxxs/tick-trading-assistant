@@ -99,16 +99,7 @@ Tick includes tools that check his ideas on past prices. None of them can place 
 - **Paper tests:** fixed rules, logged daily and never traded.
 - **Order flow recorder:** saves live NQ and MNQ trades with their buy or sell tag, to find out whether real order flow helps.
 
-**None of this has found a proven edge.** Average result per trade after costs, in R (the amount risked):
-
-| Test | Period | Result |
-|---|---|---|
-| Claude's own picks (replay) | Oct 25 – Dec 24, 2026 | -0.02R over 279 trades, margin of error 0.14R |
-| Simple rule: bounce off the level (same moments) | Oct 25 – Dec 24, 2026 | +0.08R over 338 trades, margin of error 0.13R |
-| Coin flip (same moments) | Oct 25 – Dec 24, 2026 | -0.07R over 331 trades, margin of error 0.13R |
-| Fixed rules, long backtest | May 2019 – Nov 2026 | Every rule lost, by 0.13R to 0.19R a trade |
-
-In the two-month test, every result is within its margin of error of zero, and Claude did no better than the simple rule. The long backtest doesn't include Claude's judgment.
+**None of this has found a proven edge.**
 
 ## Built with
 
