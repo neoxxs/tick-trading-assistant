@@ -29,7 +29,7 @@ Tick is a small pixel character who sits on top of your charts. Behind him is a 
 
 ## Market context
 
-Each Nasdaq setup comes with background to help the trader decide. Apart from the team read, all of this is **advice only**: it never changes a grade, size, stop or target. None of it is a proven edge.
+Each Nasdaq setup comes with background to help the trader decide. Claude reads the team read and the economic news before he grades; the rest is **advice only** and never changes a grade, size, stop or target. None of it is a proven edge.
 
 - **Team read.** Each weekday morning, a small team of AI analysts studies the news and the chart, argues the bull and bear case, and makes one call: long, short or stand aside. Claude sees it when he grades a setup. He's told it may lower a grade but never raise one.
 - **Macro picture.** Whether Treasury yields and the Nasdaq's strength against the S&P 500 are for or against the trade, plus the day's US releases.
@@ -132,7 +132,7 @@ Tick includes tools that check his ideas on past prices. None of them can place 
 
 - **Backtest:** tests his kind of levels, stops and exits with fixed rules in place of Claude, next to a coin flip.
 - **Claude replay:** shows Claude past moments with nothing after that minute, and plays out his answers.
-- **Paper tests:** seven fixed rules, locked before they were tested, logged on new days and never traded.
+- **Paper tests:** seven fixed rules, logged on new days and never traded.
 - **Account simulator:** replays past trades as thousands of make-believe accounts to see how many would survive.
 - **Order flow recorder:** saves live NQ and MNQ trades with their buy or sell tag, to find out whether real order flow helps.
 
